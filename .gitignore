@@ -1,0 +1,11 @@
+ont_credentials.txt
+ont_optical_log*.csv
+speedtest_log.csv
+wifi_log.csv
+*.log
+*.lock
+ont_monitor_last_failure*
+chromedriver*
+*.chromedriver
+__pycache__/
+*.bak
